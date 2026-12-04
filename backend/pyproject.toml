@@ -1,3 +1,7 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "liveliness-backend"
 version = "0.1.0"
@@ -19,3 +23,7 @@ dependencies = [
     "python-jose[cryptography]>=3.3",
     "passlib[bcrypt]>=1.7",
 ]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["api*", "models*", "services*"]
